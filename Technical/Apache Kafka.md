@@ -1,0 +1,50 @@
+- Kafka is a data streaming platform used for building real-time data pipelines and streaming applications
+- Ingests data from various sources, processes it and streams it to various consumers
+	- Use cases
+		- Messaging
+		- log aggregation
+		- real-time analytics
+		- event sourcing
+- High throughput and low latency
+	- Efficient storing for records
+	- supports data compression
+	- bundles messages together to reduce overhead of writing each message individually
+	- processes data asynchronously
+- Durability
+	- Messages are replicated across multiple brokers (nodes) ensuring data is not lost if a node fails
+	- Producers receive acknowledgements from brokers when data is successfully written to the log
+	- configurable retention
+		- Messages can be retained for a configurable amount of time or size
+- Workflow
+	- Producers publish messages to Kafka topics
+	- Brokers receive messages from producers and stores them in topics and divide them into partitions
+	- Each consumer in the consumer group reaches out to the partition to get data
+- Broker (node)
+	- A server that stores and serves kafka topics
+	- Each broker is part of a kafka cluster
+	- Handles storage, retrieval and replication of data
+	- Receives data from producers and serves it to consumers
+- Producers
+	- Clients that publish messages to kafka topics
+	- Ex. A web server sending logs to a logging topic
+- Topics
+	- Categories to which records are sent
+	- Organizes messages into logical channels
+	- Ex. A topic named "user-logs" for all user activity
+- Partitions
+	- Many nodes that subscribe to a topic
+	- Can use keys to determine which partition to go to
+		- Ensures order
+	- Enables parallel processing and scalability
+		- Allows multiple consumers to read from different partitions improving throughput
+	- Ex. A topic can have multiple partitions and each partition can be consumed by a different consumer
+- Consumer group
+	- A group of consumers that act together to read from the same topic
+	- Each consumer in the group is assigned a unique partition
+	- Ensures each consumer in the group processes a single message
+	- fault tolerance
+		- if a consumer fails, another consumer in the group can take over its partitions
+	- Ex. Think of a consumer group as a team where each member handles a different part of the workload. If one member steps out, another steps in to cover
+- Kafka Streams
+	- A client library for building applications and microservices
+	- Ex. A stream processing application that transforms input streams to output streams

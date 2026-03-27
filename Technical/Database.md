@@ -1,0 +1,93 @@
+### SQL
+- Queries
+	- Joins
+		- More efficient than separate tables due to leveraging the database engine's optimization
+		- INNER JOIN
+			- Returns only rows that have matching values in both tables
+		- OUTER JOIN
+			- LEFT JOIN / LEFT OUTER JOIN
+				- Returns all rows from left table and matched rows from right table
+			- RIGH JOIN / RIGHT OUTER JOIN
+				- Returns all rows from right table and matched rows from left table
+			- FULL JOIN
+				- Return all rows from both tables where they match and null values for missing match
+				- Useful for finding inconsistencies or auditing datasets
+	- Optimization
+		- Query based on specific column values
+		- Cache common query results to reduce load
+		- Use correct data types to save space
+		- Simplify joins to the bare minimum
+- Indexes
+	- A data structure much like an ArrayList that improves speed of data retrieval
+		- Like a pointer that directs the database to the location of the stored data without have to scan the entire set
+	- Pros
+		- Faster query performance
+		- Efficient sorting
+	- Cons
+		- Increases write time and storage
+	- B-tree
+- ACID compliance
+	- Principles that ensures reliable processing of database transactions
+	- Atomicity
+		- Ensures each transaction is treated as a single process, if any part of the process fails, the entire transaction fails
+		- Ex. transferring money from one account to the other, one account must be debited successfully and the other must be credited successfully
+	- Consistency
+		- Ensures each transaction transfer the db from one valid state to another
+		- Ex. No violation of foreign keys
+	- Isolation
+		- Ensures each transaction does not interfere with one another
+		- Ex. Two users booking a reservation should not be able to book the same table at the same time
+	- Durability
+		- Ensures that once a transaction is committed, the data remains stable and up to date even if the system fails
+		- Ex. A payment transaction should persist even if the data center fails
+- Optimistic/pessimistic locking
+	- Optomistic
+		- The row is not initially locked during the transaction
+		- Checks version number before transaction is committed
+		- The transaction will be rolled back and retried if there is a version mismatch
+		- Assumes that there is not enough concurrency for transactions to interfere with each other
+	- Pessimistic
+		- The row is initially locked
+		- Assumes that there is high concurrency of transactions that could interfere with each other
+		- Causes higher through-put due to increased duration of locking
+
+- SQL
+	- ![[Pasted image 20241022092759.png]]
+	- To delete table/database
+		- DROP TABLE table_name / DROP DATABASE database_name
+	- create table/database
+		- CREATE TABLE table_name / CREATE DATABASE database_name
+### Postgres
+- ACID Compliant
+- Offers a more robust solution compared to mySQL
+	- Support of custom data types
+		- arrays
+		- objects
+	- Better support for complex queries, indexing and full-text search
+	- materialized views
+		- a DB object that stores a result of a query acting as a pre-computed cache like table
+- Better for complex applications
+	- Gracefully handles complex concurrent transactions
+	- Higher performance with writes at scale
+### General
+- Normalization
+	- Breaking up tables into smaller tables based on primary key
+	- Breaking up a customer table into customer and order tables
+	- Pro's
+		- Reduces duplicate data by dividing large tables
+		- smaller tables mean faster query performance
+			- indexes perform faster on smaller (but still big) tables
+	- Cons
+		- Can make database design and queries more complex
+		- Could slow down write operations due to the need of join statements
+- Partitioning
+	- Dividing a single database into smaller and more manageable pieces
+	- breaking up a sales table into monthly partitions
+	- Within a single database
+	- Based on a certain value of a column
+- Sharding
+	- A vertical scaling type of partitioning
+	- Used to split and distribute a database across multiple machines
+	- Improves performance, scalability and fault tolerance
+	- splits into multiple databases
+		- Ex. user_ids from 1-1000 in shard 1

@@ -1,0 +1,5 @@
+- How big is the team?
+- What is the primary tech stack?
+- What does the day to day look like?
+- Where do requirements come from?
+- What are the biggest issues the project/team has had?

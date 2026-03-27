@@ -1,0 +1,44 @@
+- A lightweight modular backend framework aimed managing dependencies, promoting loose coupling, handling database transactions among other things
+- Pro's
+	- Enterprise solution
+		- Can scale with IOC
+		- Modularity of tools
+			- transaction management
+			- security
+	- Highly modular and Lightweight
+		- allows you to use only the components you need
+	- Inversion of control Container
+		- Is a design principle where the control of a program or object is managed externally by the framework
+		- an object is not responsible for creating its dependencies
+		- Supports dependency injection
+			- Dependency injection is objects receiving its dependencies from an external source rather than creating them
+			- Loose Coupling
+				- Reduces the dependency of a class on the implementation details of its dependencies
+			- Constructor Injection is better than Field Injection in most cases
+				- Constructor injection
+					-  ![[Pasted image 20241022193931.png]]
+					- Constructor Injection is immutable
+					- Easier for unit testing with mocks
+				- Field Injection
+					- ![[Pasted image 20241022194056.png]]
+					- Harder to test
+					- mutable
+					- optional dependency
+		- Beans
+			- Java Objects that are initialized by the Spring IoC container.
+			- Basically classes that are annotated
+			- Annotations describe what the code is used for
+			- IOC manages its lifecycle
+				- instantiation
+					- dependency injection
+				- destruction
+					- can perform clean up tasks
+			- @Async annotation
+				- runs the method asynchronously in a different thread
+	- Fast and highly scalable
+		- IoC
+		- Uses java which is good for highly concurrent tasks
+	- Mature ecosystem
+- Cons
+	- Learning curve
+	- Complex configuration and setup

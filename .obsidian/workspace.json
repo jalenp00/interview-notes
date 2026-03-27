@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "6cf9dc703b4a96b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a2e908ac6a5a6ac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "05ebf0830cb15fe0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Technical/Spring.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spring"
+            }
+          },
+          {
+            "id": "23d9bb0b2d33996f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Interview Questions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Interview Questions"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "29f5869aee010d67",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc747a1357486607",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e950a8d0560c0439",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f5a8f10c93f8bfc9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f20c5f1584526f26",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a537c058b9e436ad",
+    "type": "split",
+    "children": [
+      {
+        "id": "c6fe234d35664dff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cdbcf327273ad524",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Algorithms.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Algorithms"
+            }
+          },
+          {
+            "id": "2d1753ca8358f591",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Algorithms.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Algorithms"
+            }
+          },
+          {
+            "id": "8012e55496f2a47d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "19788826155df618",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Algorithms.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Algorithms"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "23d9bb0b2d33996f",
+  "lastOpenFiles": [
+    "Technical/Apache Kafka.md",
+    "Technical/Spring.md",
+    "Technical/REST API.md",
+    "Technical/Java.md",
+    "Technical/Database.md",
+    "Technical/Data structures.md",
+    "Technical/CI CD.md",
+    "Technical/Architecture.md",
+    "Technical/Algorithms.md",
+    "Interview Questions.md",
+    "Questions to ask.md",
+    "Technical/images/Pasted image 20241020175856.png",
+    "Untitled 1",
+    "Technical/images",
+    "Technical/images/Pasted image 20241020180713.png",
+    "Technical/images/Pasted image 20241024141235.png",
+    "Technical",
+    "Technical/images/Pasted image 20241028104604.png",
+    "Technical/images/Pasted image 20241028104529.png",
+    "Technical/images/Pasted image 20241028104507.png",
+    "Technical/images/Pasted image 20241022194056.png",
+    "Technical/images/Pasted image 20241022193931.png",
+    "Technical/images/Pasted image 20241020180357.png",
+    "Technical/images/Pasted image 20241024141350 1.png",
+    "Recursion.md"
+  ]
+}

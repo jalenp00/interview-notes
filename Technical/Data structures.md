@@ -1,0 +1,73 @@
+- Array
+- ArrayList
+	- Better than linked-lists for reading elements
+	- ```ArrayList<String> cars = new ArrayList<String>();
+	- ```cars.add("BMW")
+	- ```cars.add(0, "Volvo)
+		- Adds the value at a given index
+	- ```cars.get(3)
+		- Gets the value at a given index
+	- ```cars.set(0, "Ford")
+		- Updates value at a given index
+	- ```cars.remove(0)
+		- Removes an element at a given index
+		- ```cars.removeFirst or last
+		- ```cars.remove("Ford")
+	- ```cars.clear()
+		- Clears list
+	- ```cars.size()
+		- Returns size of list
+- Linked List
+	- Better than ArrayLists for updating, inserting and removing elements
+	- ```LinkedList<String> cars = new LinkedList<String>();
+	- ```cars.add("BMW")
+	- ```cars.add(0, "Volvo)
+		- Adds the value at a given index
+		- - ```cars.addFirst or last
+		- ```cars.add("Ford")
+	- ```cars.get(3)
+		- Gets the value at a given index
+		- - ```cars.getFirst or last
+		- ```cars.get("Ford")
+	- ```cars.set(0, "Ford")
+		- Updates value at a given index
+	- ```cars.remove(0)
+		- Removes an element at a given index
+	- ```cars.clear()
+		- Clears list
+	- ```cars.size()
+		- Returns size of list
+- Stack/Queue
+	- Stack is FILO
+	- Queue is FIFO
+	- ```Stack<Integer> stack = new Stack<>();
+	- ```stack.push(1)
+	- ```stack.pop()
+	- Have to implement a queue using linked list
+- Hashmap
+	- ```HashMap<String, String> capitalCities = new HashMap<String, String>();```
+	- ```capitalCities.put("Lansing", "Michigan")```
+	- ```capitalCities.get("Lansing)```
+		- returns value: "Michigan"
+	- ```capitalCities.remove("Lansing")```
+		- removes key value pair
+	- ```capitalCities.clear()```
+		- clears the hashmap
+- HashTable
+	- Use Hashmap: Not as efficient as hashmap
+- Tree
+	- Binary Search Tree (A sorted Binary Tree)
+		- ```root.left
+		- ```root.right
+		- ```root.val
+- Sets
+	- Lists that only contain unique elements
+	- HashSet
+		- Does not maintain any order of elements
+		- Allows one null element
+		- best for speed and memory efficiency when order doesn't matter
+	- TreeSet
+		- Stores elements in a sorted order
+		- 
+	- LinkedHashSet
+		- maintains insertion order

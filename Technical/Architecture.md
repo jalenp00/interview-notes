@@ -1,0 +1,82 @@
+- Model View Controller (MVC)
+	- Separation of concerns
+		- Application is split up into modules that are easier to follow and maintain
+	- Backend
+		- Model
+			- Entities
+			- Repos
+			- Services
+		- View
+			- Rest API
+			- Endpoints
+		- Controller
+			- Handle HTTP requests and map endpoints
+	- Frontend
+		- Model
+			- State Management:
+			- Data Models
+				- How you map data received from api calls
+		- View
+			- Components that render UI
+			- Containers that fetch data and pass it to components
+		- Controller
+			- Fetch data from backend
+			- Handle user interactions to dispatch actions or change state
+- OOP
+	- Encapsulation
+		- Methods are only accessed through their class
+		- Variables are private and accessed through getters and settters
+	- Data Abstraction
+		- Useful for hiding boiler plate and complex logic away from main business logic to improve maintainability, productivity and readability
+	- Polymorphism
+		- Objects are treated as an instance of their parent class
+		- Reduces code duplication
+		- Optimizes adding new instances of a class
+	- Inheritance
+		- Allows a class to inherit the properties and methods of another class
+	- Composition is often better than inheritance (class of classes)
+		- Composition allows you to only make calls to the methods you want
+		- Reduces complexity because you dont need to create a whole other class implementation
+		- "has-a" relationship
+		- Composition is like lego bricks that can be used by any model where Inheritance is assembled in the factory and you can choose the color
+	- Classes
+		- Extends keyword
+			- Represents "is-a" relationship with superclass
+			- Can only have one per class
+			-  A class can use both extends and implements together
+		- Implements
+			- Represents a "can-do" relationship
+			- Can have multiple per class
+		- Abstract class (extends)
+			- Provides a base class with functionality that subclasses can extend
+			- Can have abstract and normal methods
+			- non-constant variables
+			- Abstract methods have to be implemented by the class extending the abstract class
+		- Interface (implements)
+			- Defines a contract that implementing classes must follow
+			- public, static or final variables
+			- can implement multiple interfaces 
+	- Design Patters
+		- Why use them?
+			- Promotes loose-coupling
+			- Abstracts away a lot of instantiation code
+		- Strategy patterns
+			- A design pattern that enables selecting between different classes during runtime
+			- A child class of an interface that is wrapped by another class that accepts any instance of the parent class
+			- ![[Pasted image 20241020175856.png]]
+		- Builder patterns
+			- Allows you to create a complex object step-by-step 
+			- ![[Pasted image 20241020180357.png]]
+		- Factory patterns
+			- Provides an interface for creating objects without needing to know what classes it uses
+			- ![[Pasted image 20241020180713.png]]
+			- When to use factory vs strategy
+				- factory over strategy
+					- 
+	- Methods
+		- Overloading
+			- Allows a class to have multiple methods of the same name with different parameters
+		- Overriding
+			- Allows a subclass to provide a different implementation of a method that is already defined in its superclass
+		- Any method of the superclass has the potential to be overloaded and overridden
+		- A child class can perform overriding and overloading on the same method

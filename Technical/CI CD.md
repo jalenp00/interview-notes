@@ -1,0 +1,5 @@
+- Continuous integration
+	- Automates the process of integrating code from multiple sources into one repository
+	- Builds and tests are done automatically and if they pass, they are merged into the main branch
+- Continuous deployment
+	- Automatically deploys test and build validated code into production

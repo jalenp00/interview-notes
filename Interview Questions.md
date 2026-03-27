@@ -1,0 +1,27 @@
+- Introduction
+	- My name is Jalen Pownell and I am currently a Full Stack Web Developer and I am currently working with Angular.JS, Spring, OracleDB and JPA but in my free time I have been tinkering around with Vue.JS, node, fastAPI, MongoDB  and Docker
+- Best practices for programming
+	- clear and consistent naming
+	- comments should explain why a method is doing something (if needed)
+	- adhere formatting principles
+	- Graceful error handling
+	- In most cases, methods be modular
+		- Simple and reusable
+- What design patterns do you use
+	- MVC
+	- Dependency Injection
+	- If you want to count it as a design pattern, bean factory via beans
+- What was your biggest challenge on the job
+	- Understanding the requirements for a given ticket
+		- Very limited documentation and explanations of the nuance of a given process
+	- Had to communicate with other developers and project manager to ensure an understanding of how to get the desired goal
+- What was the biggest conflict you had at work and how did you handle it
+	- I wouldn't say I had any conflicts at work, just discrepancies in how or what could be done
+	- If I had the opinion that something would not be a good idea or should not be done I would consult the senior developer and get a second opinion. Either he or I would talk to the PM and they would consult the customer
+- Biggest Strengths
+	- I am very personable and love collaborating with others and making connections
+	- I highly motivated to learn and grow my knowledge, skills and experience both as a software engineer and as a leader from those with more experience than me. 
+	- I welcome constructive criticism
+	- I'm a self starter, I can learn on my own and have a good sense if I'm doing something the right way or not
+- Biggest weakness
+	- public speaking

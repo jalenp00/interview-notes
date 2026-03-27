@@ -1,0 +1,86 @@
+- Why use java
+	- Platform independence thanks to the Java Virtual Machine
+	- Supports OOP principles
+	- Standard and community libraries
+	- Garbage collection
+	- High performance with JIT compiler (Just in time)
+- Java tech
+	- JDK (Java Development Kit)
+		- Provides compiler, libraries and other tools to develop java applications
+	- JRE (Java Runtime Environment)
+		- Provides libraries, JVM and other components to run java applications
+	- JVM (Java Virtual Machine)
+		- Includes the intepretor and JIT Compiler
+			- Intepretor
+				- Takes in java code and turns it into bytecode
+			- Just In Time Compiler
+				- Take is bytecode and converts it into machine code to be platform independent
+		- Houses the garbage collector
+	- ![[Pasted image 20241024141350.png]]
+- Keywords
+	- final
+		- Defines a constant
+		- immutable
+		- classes with final cannot be inherited
+		- methods with final cannot be overridable/overridden
+	- static (mutable)
+		- Indicates that the variable, method or nested class belongs to the class itself rather than an instance
+		- ##### Shared among all instances of the class
+		- Use cases:
+			- Math.max()
+				- max is static
+			- you could have a variable that increments whenever the class is initialized and read that variable to enforce singleton 
+	- Public, private, protected and default (access modifiers)
+		- Determine visibility and accessibility of classes, variables and methods
+		- Defualt
+			- Can be accessed from within the same package
+		- Public
+			- Can be used anywhere
+		- Private
+			- Can only be used within the same class
+		- Protected
+			- Can only be used within the same package or subclass
+- methods
+	- hashcode()
+		- returns an integer hash code value of the object
+		- used to compare two objects
+		- used behind the scenes by hash-based collections to retrieve keys
+	- equals()
+		- compares the values of two objects
+	- ==
+		- for primitive data types, it compares the value
+		- for reference data types, it compares the memory reference
+	- forEach vs stream
+		- use stream when you dont want side effects
+			- Creates a new object
+		- use stream for filtering, mapping and reducing
+	- .filter()
+		- Used to only get elements that meet a critearia
+			- finding ints that are even
+	- .reduce()
+		- Used to reduce an object to a single value
+			- like adding the sum of all the ints
+	- .map()
+		- Used to transform elements into something else
+			- Changing the first character of a string into an uppercase
+- Serialization/Deserialization
+	- Converts an object into bytes
+	- when objects are sent over http calls or when objects are saved to a database
+- Memory Management
+	- Heap
+		- Used for dynamic memory allocation for objects and class instances
+	- Stack
+		- Used for static memory allocation
+			- Each thread has its own stack
+		- Stores method calls, local variables and references to objects in the heap
+	- Garbage Collection
+		- Automatically reclaims memory 
+- Exceptions
+	- Checked Exceptions
+		- Must be caught or declared in the method signature
+		- Checked at compile time
+		- Ex. IOException, SQLException
+	- Unchecked Exceptions
+		- Not required to be caught or declared in method signature
+		- Runtime Exceptions
+		- NullPointerException, ArrayIndexOutOfBoundsException
